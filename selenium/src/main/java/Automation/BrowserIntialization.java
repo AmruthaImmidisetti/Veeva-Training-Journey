@@ -8,7 +8,7 @@ import java.sql.SQLOutput;
 public class BrowserIntialization {
     public static void main(String[] args){
         WebDriver driver=new ChromeDriver();
-        driver.get("https://www.youtube.com/");
+        driver.get("https://www.google.com/");
         System.out.println("The title: "+driver.getTitle());
         driver.quit();
     }
